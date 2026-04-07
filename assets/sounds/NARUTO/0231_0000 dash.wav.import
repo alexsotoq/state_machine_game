@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c3r4kq8p0w84a"
+path="res://.godot/imported/0231_0000 dash.wav-3498f7030ca982d593196eaedc9db974.sample"
+
+[deps]
+
+source_file="res://assets/sounds/NARUTO/0231_0000 dash.wav"
+dest_files=["res://.godot/imported/0231_0000 dash.wav-3498f7030ca982d593196eaedc9db974.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

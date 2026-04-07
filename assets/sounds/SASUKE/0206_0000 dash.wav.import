@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bsnf3qvr2aj21"
+path="res://.godot/imported/0206_0000 dash.wav-053b1488dcea3c9a6941f8d08f43b7dd.sample"
+
+[deps]
+
+source_file="res://assets/sounds/SASUKE/0206_0000 dash.wav"
+dest_files=["res://.godot/imported/0206_0000 dash.wav-053b1488dcea3c9a6941f8d08f43b7dd.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://c8n11k7bnfqxw"]
+
+[ext_resource type="Script" uid="uid://2gy3g3dykwgl" path="res://menu.gd" id="1_ouk20"]
+[ext_resource type="Texture2D" uid="uid://cjjhhq08mcin" path="res://assets/backgrounds and items/MenuIntro.png" id="2_ouk20"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mae5d"]
+atlas = ExtResource("2_ouk20")
+region = Rect2(-5.4166183, 1657.25, 263.86182, 199.54932)
+
+[node name="Menu" type="Control" unique_id=892308059]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_ouk20")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=158884478]
+layout_mode = 0
+offset_right = 1155.0
+offset_bottom = 653.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_mae5d")
+
+[node name="Label" type="Label" parent="." unique_id=596961531]
+layout_mode = 0
+offset_left = 676.0
+offset_top = 402.0
+offset_right = 971.0
+offset_bottom = 454.0
+theme_override_colors/font_color = Color(0.972549, 0.15686275, 0.1254902, 1)
+theme_override_font_sizes/font_size = 35
+text = "SHINOBI FIGHTS"
+
+[node name="Button" type="Button" parent="." unique_id=31115053]
+layout_mode = 0
+offset_left = 512.0
+offset_top = 492.0
+offset_right = 658.0
+offset_bottom = 563.0
+theme_override_colors/font_color = Color(0.972549, 0.28235295, 0.0627451, 1)
+theme_override_colors/font_hover_color = Color(0.972549, 0.40784314, 0.0627451, 1)
+theme_override_font_sizes/font_size = 45
+text = "JUGAR"
+
+[node name="Label2" type="Label" parent="." unique_id=1103619635]
+layout_mode = 0
+offset_left = 217.0
+offset_top = 622.0
+offset_right = 983.0
+offset_bottom = 669.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 15
+text = "CONTRERAS DUARTE MARIANGEL LILIBETH • LEON CAMACHO ADRIANA • SOTO QUIÑONEZ ALEX EDUARDO
+"
+
+[node name="Label3" type="Label" parent="." unique_id=912595786]
+layout_mode = 0
+offset_left = 48.0
+offset_right = 324.0
+offset_bottom = 23.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "DISEÑO DE VIDEOJUEGOS | TAREA 2"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

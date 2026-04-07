@@ -1,0 +1,203 @@
+[gd_scene format=3 uid="uid://3d0mlhj6f8jg"]
+
+[ext_resource type="Script" uid="uid://dhvuwjgrk2udc" path="res://main.gd" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://br5b0c6rvr5e7" path="res://enemy/enemy.tscn" id="2_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://ki8eqe763a3h" path="res://assets/backgrounds and items/Training Field.png" id="2_lquwl"]
+[ext_resource type="Texture2D" uid="uid://ch60nkjnfet3p" path="res://assets/backgrounds and items/3rd Training Field.png" id="3_7mycd"]
+[ext_resource type="PackedScene" uid="uid://ct5tucelnsnbp" path="res://player/player.tscn" id="3_lquwl"]
+[ext_resource type="Texture2D" uid="uid://d1cgve62wpa7a" path="res://assets/backgrounds and items/Profiles.png" id="6_7mycd"]
+[ext_resource type="Texture2D" uid="uid://0asty5kv5me4" path="res://assets/backgrounds and items/Items Effects  Icons.png" id="7_272bh"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5vw27"]
+size = Vector2(87.72835, 15.720001)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kek77"]
+size = Vector2(88.60124, 17.279999)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lquwl"]
+size = Vector2(31.148415, 5.7391186)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7mycd"]
+size = Vector2(28.25972, 7.4049597)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_272bh"]
+size = Vector2(27.42041, 8.8853035)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4c57u"]
+size = Vector2(20, 697)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h2yge"]
+size = Vector2(1156, 38.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_272bh"]
+atlas = ExtResource("6_7mycd")
+region = Rect2(7.0853577, 6.557274, 53.94525, 68.19494)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_5vw27"]
+load_path = "res://.godot/imported/Profiles.png-795405533bf0886f25d4b21cd83493fc.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kek77"]
+atlas = SubResource("CompressedTexture2D_5vw27")
+region = Rect2(10.945084, 822.4487, 44.41462, 68.16406)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5vw27"]
+atlas = ExtResource("7_272bh")
+region = Rect2(72.17116, 458.19034, 67.43811, 31.074432)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4c57u"]
+atlas = ExtResource("7_272bh")
+region = Rect2(314.03632, 463.94064, 43.956573, 4.913849)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_efxa6"]
+atlas = ExtResource("7_272bh")
+region = Rect2(206.54572, 459.27277, 65.31116, 29.856537)
+
+[node name="Main" type="Node2D" unique_id=1743758617]
+script = ExtResource("1_h2yge")
+
+[node name="FondoSprite" type="Sprite2D" parent="." unique_id=61536692]
+position = Vector2(580.50006, 318.24994)
+scale = Vector2(2.288967, 1.892132)
+texture = ExtResource("2_lquwl")
+
+[node name="RamaArbol1" type="Sprite2D" parent="." unique_id=1782985085]
+position = Vector2(1045, 378)
+scale = Vector2(2.2911642, 1.9230767)
+texture = ExtResource("3_7mycd")
+region_enabled = true
+region_rect = Rect2(51.468258, 595.2325, 122.39601, 39.888)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="RamaArbol1" unique_id=1236919310]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RamaArbol1/StaticBody2D" unique_id=1044819028]
+position = Vector2(-5.4557495, 2.1399994)
+shape = SubResource("RectangleShape2D_5vw27")
+
+[node name="RamaArbol2" type="Sprite2D" parent="." unique_id=1550752867]
+position = Vector2(132.99998, 381)
+scale = Vector2(2.2911642, 1.9230767)
+texture = ExtResource("3_7mycd")
+flip_h = true
+region_enabled = true
+region_rect = Rect2(51.468258, 595.2325, 122.39601, 39.888)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="RamaArbol2" unique_id=1940539974]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RamaArbol2/StaticBody2D" unique_id=1771514388]
+position = Vector2(4.14637, 1.3600006)
+shape = SubResource("RectangleShape2D_kek77")
+
+[node name="Tronco1" type="Sprite2D" parent="." unique_id=779865147]
+position = Vector2(464.99997, 555.18756)
+scale = Vector2(2.27941, 1.7837327)
+texture = ExtResource("3_7mycd")
+region_enabled = true
+region_rect = Rect2(335.08655, 399.79678, 34.991028, 63.942627)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Tronco1" unique_id=288963636]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Tronco1/StaticBody2D" unique_id=1796159128]
+position = Vector2(-0.4387001, -29.257502)
+scale = Vector2(1, 0.9999992)
+shape = SubResource("RectangleShape2D_lquwl")
+one_way_collision = true
+
+[node name="Tronco2" type="Sprite2D" parent="." unique_id=80015487]
+position = Vector2(591, 553.25006)
+scale = Vector2(2.2647061, 1.851563)
+texture = ExtResource("3_7mycd")
+region_enabled = true
+region_rect = Rect2(371.1385, 398.32227, 34.771637, 64.90704)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Tronco2" unique_id=1761172926]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Tronco2/StaticBody2D" unique_id=1857796859]
+position = Vector2(-0.44155884, -25.917389)
+scale = Vector2(1, 0.99999946)
+shape = SubResource("RectangleShape2D_7mycd")
+one_way_collision = true
+
+[node name="Tronco3" type="Sprite2D" parent="." unique_id=51149028]
+position = Vector2(716, 553.5)
+scale = Vector2(2.2428563, 1.8000003)
+texture = ExtResource("3_7mycd")
+region_enabled = true
+region_rect = Rect2(406.21533, 398.15918, 35.223206, 65.027466)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Tronco3" unique_id=1036082875]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Tronco3/StaticBody2D" unique_id=683316572]
+position = Vector2(0.44586182, -26.209686)
+scale = Vector2(0.99999994, 1)
+shape = SubResource("RectangleShape2D_272bh")
+one_way_collision = true
+
+[node name="Frame" type="StaticBody2D" parent="." unique_id=260091211]
+
+[node name="ParedIzq" type="CollisionShape2D" parent="Frame" unique_id=1578636776]
+position = Vector2(-9, 343)
+shape = SubResource("RectangleShape2D_4c57u")
+
+[node name="ParedDer" type="CollisionShape2D" parent="Frame" unique_id=279093483]
+position = Vector2(1163, 342)
+shape = SubResource("RectangleShape2D_4c57u")
+
+[node name="Enemy" parent="." unique_id=587273205 instance=ExtResource("2_1bvp3")]
+position = Vector2(1048, 313)
+
+[node name="Player" parent="." unique_id=1478782667 instance=ExtResource("3_lquwl")]
+position = Vector2(140, 324)
+
+[node name="Floor" type="StaticBody2D" parent="." unique_id=1260014864]
+
+[node name="ColorRect" type="ColorRect" parent="Floor" unique_id=1408804606]
+visible = false
+offset_top = 632.0
+offset_right = 1152.0
+offset_bottom = 675.0
+color = Color(0.44313726, 0.5764706, 0.28235295, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor" unique_id=1131184273]
+position = Vector2(578, 665.25)
+shape = SubResource("RectangleShape2D_h2yge")
+one_way_collision = true
+
+[node name="Interface" type="CanvasLayer" parent="." unique_id=966555318]
+
+[node name="IconoPlayer" type="TextureRect" parent="Interface" unique_id=29413438]
+offset_left = 12.0
+offset_top = 11.0
+offset_right = 92.0
+offset_bottom = 113.0
+texture = SubResource("AtlasTexture_272bh")
+
+[node name="IconoEnemy" type="TextureRect" parent="Interface" unique_id=1367240132]
+offset_left = 1067.0
+offset_top = 18.0
+offset_right = 1131.0
+offset_bottom = 114.0
+texture = SubResource("AtlasTexture_kek77")
+
+[node name="BarPlayer" type="TextureProgressBar" parent="Interface" unique_id=575856432]
+offset_left = 86.0
+offset_top = 39.0
+offset_right = 156.0
+offset_bottom = 73.33333
+scale = Vector2(2, 2)
+max_value = 3.0
+value = 3.0
+texture_under = SubResource("AtlasTexture_5vw27")
+texture_progress = SubResource("AtlasTexture_4c57u")
+texture_progress_offset = Vector2(18, 16.585)
+
+[node name="BarEnemy" type="TextureProgressBar" parent="Interface" unique_id=1198858562]
+offset_left = 1062.0
+offset_top = 40.0
+offset_right = 1129.5
+offset_bottom = 74.33333
+scale = Vector2(-2, 2)
+max_value = 3.0
+value = 3.0
+texture_under = SubResource("AtlasTexture_efxa6")
+texture_progress = SubResource("AtlasTexture_4c57u")
+texture_progress_offset = Vector2(18, 15.54)

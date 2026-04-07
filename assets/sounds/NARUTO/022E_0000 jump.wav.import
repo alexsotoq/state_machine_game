@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://belprle2gke53"
+path="res://.godot/imported/022E_0000 jump.wav-9f84fc85634d7aec4fb1c755dd4a4ea8.sample"
+
+[deps]
+
+source_file="res://assets/sounds/NARUTO/022E_0000 jump.wav"
+dest_files=["res://.godot/imported/022E_0000 jump.wav-9f84fc85634d7aec4fb1c755dd4a4ea8.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

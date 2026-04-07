@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dpla545nbx11w"
+path="res://.godot/imported/020C_0000 dead.wav-7fa297b3c25935906e9de7c15802fcc2.sample"
+
+[deps]
+
+source_file="res://assets/sounds/SASUKE/020C_0000 dead.wav"
+dest_files=["res://.godot/imported/020C_0000 dead.wav-7fa297b3c25935906e9de7c15802fcc2.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

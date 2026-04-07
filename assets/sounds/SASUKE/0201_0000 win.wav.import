@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://535otskq21ue"
+path="res://.godot/imported/0201_0000 win.wav-d2f50a2e36da79998fa1230ef60c1396.sample"
+
+[deps]
+
+source_file="res://assets/sounds/SASUKE/0201_0000 win.wav"
+dest_files=["res://.godot/imported/0201_0000 win.wav-d2f50a2e36da79998fa1230ef60c1396.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

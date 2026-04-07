@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://uno7nd6utnmi"
+path="res://.godot/imported/023A_0000 dead.wav-30391f8f46409e8aa3ed8e7aadecc36a.sample"
+
+[deps]
+
+source_file="res://assets/sounds/NARUTO/023A_0000 dead.wav"
+dest_files=["res://.godot/imported/023A_0000 dead.wav-30391f8f46409e8aa3ed8e7aadecc36a.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

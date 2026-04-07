@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://3d0mlhj6f8jg"]
+
+[ext_resource type="Script" uid="uid://dhvuwjgrk2udc" path="res://main.gd" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://br5b0c6rvr5e7" path="res://enemy/enemy.tscn" id="2_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://ki8eqe763a3h" path="res://assets/backgrounds/Training Field.png" id="2_lquwl"]
+[ext_resource type="PackedScene" uid="uid://ct5tucelnsnbp" path="res://player/player.tscn" id="3_lquwl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h2yge"]
+size = Vector2(1152, 43)
+
+[node name="Main" type="Node2D" unique_id=1743758617]
+script = ExtResource("1_h2yge")
+
+[node name="FondoSprite" type="Sprite2D" parent="." unique_id=61536692]
+position = Vector2(580, 318.50006)
+scale = Vector2(2.2837129, 1.8908632)
+texture = ExtResource("2_lquwl")
+
+[node name="Enemy" parent="." unique_id=587273205 instance=ExtResource("2_1bvp3")]
+position = Vector2(1002, 595)
+
+[node name="Player" parent="." unique_id=1478782667 instance=ExtResource("3_lquwl")]
+position = Vector2(213, 599)
+
+[node name="Floor" type="StaticBody2D" parent="." unique_id=1260014864]
+
+[node name="ColorRect" type="ColorRect" parent="Floor" unique_id=1408804606]
+offset_top = 632.0
+offset_right = 1152.0
+offset_bottom = 675.0
+color = Color(0.44313726, 0.5764706, 0.28235295, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor" unique_id=1131184273]
+position = Vector2(575, 652)
+shape = SubResource("RectangleShape2D_h2yge")
